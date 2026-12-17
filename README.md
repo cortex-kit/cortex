@@ -1,14 +1,15 @@
 # Cortex
 
-Un second cerveau installé chez vous, en français, par une suite d'étapes guidées. Version 2.5.0.
+Cortex transforme les sources que vous choisissez en notes Markdown. Pour savoir si le dossier vous sert, donnez-lui les questions auxquelles vous voulez pouvoir répondre. Une autre session devra y répondre en citant vos notes. Version 2.6.0.
 
-## Trois gestes
+## Commencer
 
-1. Installer Claude Code, puis dans un terminal :
-   `claude plugin marketplace add cortex-kit/cortex && claude plugin install cortex@cortex-kit`
-2. Ouvrir Claude Code et écrire : **installe mon second cerveau**
-3. À la fin de chaque séance, écrire : **clôture**
+Ouvrez un dossier avec un agent qui sait lire et écrire des fichiers. Donnez-lui la [consigne en six passes](skills/cortex-vault/SKILL.md). Dans Claude Code équipé de Cortex, dites « installe mon second cerveau ».
 
-Sous Windows natif, les commandes que lance l'assistant ne sont pas confinées à votre second cerveau : seules les règles de lecture et d'édition protègent vos dossiers de travail. Rien ne bloque l'installation, mais pour un poste qui porte des données sensibles, utilisez Claude Code dans WSL2, le sous-système Linux de Windows, où ce confinement s'applique.
+> Mon vault est dans `atelier/`. Tu peux y écrire. Lis les deux avis que je joins. Quand part la collecte ? Qui reçoit les caisses ? Limite-toi à ces deux sources. Laisse les originaux en place.
 
-La notice pas à pas : [`notice/LISEZ-MOI.html`](notice/LISEZ-MOI.html). Les outils du poste : [`outils/OUTILS.md`](outils/OUTILS.md).
+L’agent garde le texte dans `raw/`, écrit une idée par note, relie les notes, puis rouvre chaque passage avant de le déclarer vérifié. Chaque matin, `today.md` propose trois notes à relire. Après 90 jours sans lecture, les notes rejoignent l’archive.
+
+Ouvrez une session neuve dans le dossier. Demandez-lui de répondre aux questions de `QUESTIONS.md` avec les seules notes du vault et un chemin par phrase. Vous trouverez dans `gaps.md` les questions encore ouvertes et la source qui permettrait de répondre.
+
+Pour installer la version diffusée sur la marketplace, utilisez `claude plugin marketplace add cortex-kit/cortex` puis `claude plugin install cortex@cortex-kit`. Pour essayer la version 2.6.0 depuis cette branche, suivez la [notice locale](notice/LISEZ-MOI.html). Le [guide des outils](outils/OUTILS.md) précise ce qu’il faut sur le poste.

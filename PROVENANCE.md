@@ -4,7 +4,7 @@
 
 Ce fichier est embarqué à la racine du zip. Il porte, pour chaque skill annexe qui part avec le paquet, son origine, son auteur, sa licence et le verdict de redistribution. La notice MIT de la skill empruntée est reproduite en fin de fichier : sa présence dans le zip est une condition de la licence.
 
-Les outils installés par le maillon 0 (lecteur de notes, uv, markitdown, git, gh, GitHub Desktop, Buzz, Softeria, mcp-email) ne sont pas redistribués : chacun s'installe depuis son éditeur. Leur licence et leur adresse sont dans `outils/OUTILS.md`.
+Le paquet contient des consignes Markdown. Les outils du poste sont décrits dans `outils/OUTILS.md`.
 
 ## Verdicts
 

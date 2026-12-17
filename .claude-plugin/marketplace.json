@@ -2,12 +2,15 @@
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "cortex-kit",
   "description": "Cortex : un second cerveau installable par un novice, en français. Le dépôt est sa propre marketplace.",
-  "owner": { "name": "cortex-kit", "url": "https://github.com/cortex-kit" },
+  "owner": {
+    "name": "cortex-kit",
+    "url": "https://github.com/cortex-kit"
+  },
   "plugins": [
     {
       "name": "cortex",
       "source": "./",
-      "description": "Second cerveau Obsidian installé par une suite d'étapes guidées : poste, cadrage par profil, inventaire, ontologie, rangement, installation, peuplement, agents, passation, fédération.",
+      "description": "Crée un dossier de notes Markdown et teste les réponses aux questions à partir de sources vérifiées.",
       "category": "productivity"
     }
   ]
