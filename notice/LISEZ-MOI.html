@@ -5,7 +5,8 @@
 <p>Choisissez un dossier, un texte et une question concrète. Un éditeur de texte suffit pour lire le résultat.</p>
 <h2>Démarrer avec la version 2.6.0</h2>
 <p>Depuis la racine de cette copie du dépôt, lancez <code>claude --plugin-dir .</code> et dites « installe mon second cerveau ». Avec le zip, dépliez les dossiers de skills dans le répertoire personnel <code>.claude/skills/</code> et ouvrez une session Claude Code. En cas de dossier homonyme, gardez votre exemplaire. Vous pouvez aussi donner le contenu de <code>cortex-vault/SKILL.md</code> à votre agent.</p>
-<p>Indiquez le chemin du dossier, les sources à copier, les questions, les changements permis et le budget. Par exemple, autorisez l’écriture dans le vault et limitez le lot à deux avis. Pour reprendre un vault 2.5, choisissez les sources à traiter. Les anciennes fiches gardent leur place.</p>
+<p>Indiquez le chemin du dossier, les sources à copier, les questions, les changements permis et le budget. Par exemple, autorisez l’écriture dans le vault et limitez le lot à deux avis. Pour reprendre un vault 2.5, nommez la skill <code>cortex-vault</code> et choisissez les sources à traiter : sinon, les skills propres au vault répondent à sa place. Les anciennes fiches gardent leur place.</p>
+<p>Si une version 2.5 est dépliée dans <code>.claude/skills/</code>, sortez-en les dossiers <code>cortex-0-poste</code> à <code>cortex-8-federation</code> : ils répondent à la même phrase. Pour régénérer un commun fédéré, gardez la version 2.5.0.</p>
 <ol>
 <li><strong>Capturer.</strong> Le texte intégral rejoint <code>raw/</code> avec sa date de collecte, son origine et son adresse exacte.</li>
 <li><strong>Découper.</strong> Chaque note porte le nom de son idée et cite le passage qui la soutient.</li>
